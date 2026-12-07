@@ -1,3 +1,7 @@
 target/
 .vscode/
 .idea/
+
+# Локальні файли з секретами (MONGO_URI)
+.env
+*.env
