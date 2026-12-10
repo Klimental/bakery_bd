@@ -13,7 +13,7 @@ import java.util.List;
 import java.util.Scanner;
 
 /**
- * Додаток для редагування бази даних пекарні.
+ * Application for editing the bakery database.
  */
 @SpringBootApplication
 public class BakeryApplication implements CommandLineRunner {
@@ -63,7 +63,7 @@ public class BakeryApplication implements CommandLineRunner {
                 StandardCharsets.UTF_8))) {
             List<String[]> records = reader.readAll();
 
-            records.remove(0); // Видалити перший рядок з назвами стовпців
+            records.remove(0); // Remove the header row with column names
 
             List<Baking> bakingList = new ArrayList<>();
             for (String[] record : records) {

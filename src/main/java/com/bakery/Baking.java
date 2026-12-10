@@ -5,7 +5,7 @@ import org.springframework.data.mongodb.core.mapping.Document;
 import org.springframework.data.mongodb.core.mapping.Field;
 
 /*
-  Колекція, в якій зберігаються документи бази даних MongoDB, що представляють сутність рядка з таблиці випікань пекарні.
+  Collection that stores MongoDB documents, each representing a row from the bakery bakings table.
 */
 @Document(collection = "bakery-bakings")
 public class Baking {
